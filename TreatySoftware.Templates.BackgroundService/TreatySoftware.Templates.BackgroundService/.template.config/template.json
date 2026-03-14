@@ -1,0 +1,109 @@
+{
+    "$schema": "http://json.schemastore.org/template",
+    "author": "TreatySoftware",
+    "classifications": [
+        "Worker",
+        "BackgroundService",
+        "Hangfire",
+        "Serilog"
+    ],
+    "identity": "TreatySoftware.BackgroundService",
+    "name": "TreatySoftware Background Service with Hangfire",
+    "shortName": "ts-backgroundservice",
+    "description": "A .NET 8 Worker Service template with Hangfire job processing, Serilog logging, and cross-platform support (Windows Service / Linux systemd).",
+    "tags": {
+        "language": "C#",
+        "type": "project"
+    },
+    "sourceName": "TreatySoftware.Templates.BackgroundService",
+    "preferNameDirectory": true,
+    "symbols": {
+        "projectName": {
+            "type": "parameter",
+            "datatype": "string",
+            "description": "The name of the project (e.g., 'MyCompany.MyProject.BackgroundService')",
+            "defaultValue": "TreatySoftware.Templates.BackgroundService",
+            "replaces": "TreatySoftware.Templates.BackgroundService",
+            "fileRename": "TreatySoftware.Templates.BackgroundService"
+        },
+        "serviceName": {
+            "type": "parameter",
+            "datatype": "string",
+            "description": "The service name for Windows/Linux service installation",
+            "defaultValue": "MyBackgroundService",
+            "replaces": "HangfireWorkerService"
+        },
+        "dashboardPort": {
+            "type": "parameter",
+            "datatype": "integer",
+            "description": "The port number for the Hangfire dashboard",
+            "defaultValue": "5000",
+            "replaces": "5000"
+        },
+        "userSecretsId": {
+            "type": "generated",
+            "generator": "guid",
+            "replaces": "b1ceee11-072b-4b07-afb7-e286c28828f9",
+            "parameters": {
+                "format": "D"
+            }
+        },
+        "addExamples": {
+            "type": "parameter",
+            "datatype": "bool",
+            "defaultValue": "false",
+            "description": "Include example files (ExampleJobs, DataProcessingJob, HangfireJobScheduler)"
+        }
+    },
+    "sources": [
+        {
+            "modifiers": [
+                {
+                    "exclude": [
+                        "obj/**",
+                        "bin/**",
+                        "*.user",
+                        "logs/**"
+                    ]
+                },
+                {
+                    "condition": "(!addExamples)",
+                    "exclude": [
+                        "Jobs/ExampleJobs.cs",
+                        "Jobs/DataProcessingJob.cs",
+                        "Extensions/HangfireJobScheduler.cs"
+                    ]
+                }
+            ]
+        }
+    ],
+    "postActions": [
+        {
+            "id": "restore",
+            "description": "Restore NuGet packages",
+            "manualInstructions": [
+                {
+                    "text": "Run 'dotnet restore' to restore NuGet packages"
+                }
+            ],
+            "actionId": "210D431B-A78B-4D2F-B762-4ED3E3EA9025",
+            "continueOnError": true
+        },
+        {
+            "id": "instructions",
+            "description": "Manual actions required",
+            "manualInstructions": [
+                {
+                    "text": "To run the service: dotnet run"
+                },
+                {
+                    "text": "Dashboard available at: http://localhost:5000/hangfire"
+                },
+                {
+                    "text": "See .install-scripts/ for Windows/Linux service installation"
+                }
+            ],
+            "actionId": "AC1156F7-BB77-4DB8-B28F-24EEBCCA1E5C"
+        }
+    ]
+}

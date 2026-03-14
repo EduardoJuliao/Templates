@@ -1,0 +1,45 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "TreatySoftware",
+  "identity": "TreatySoftware.E2ETests",
+  "name": "TreatySoftware E2E Tests",
+  "shortName": "ts-e2etests",
+  "description": "A .NET 8 Playwright E2E test project template with Page Object Model pattern, multi-browser support, and configurable test settings.",
+  "classifications": ["Test", "E2E", "Playwright", "Automation"],
+  "sourceName": "TreatySoftware.Templates.E2ETests",
+  "preferNameDirectory": true,
+  "tags": {
+    "language": "C#",
+    "type": "project"
+  },
+  "symbols": {
+    "addExamples": {
+      "type": "parameter",
+      "datatype": "bool",
+      "defaultValue": "false",
+      "description": "Include example Page Object (ExamplePage) and sample tests."
+    }
+  },
+  "sources": [
+    {
+      "modifiers": [
+        {
+          "exclude": ["obj/**", "bin/**", "*.user"]
+        },
+        {
+          "condition": "(!addExamples)",
+          "exclude": [
+            "Pages/ExamplePage.cs",
+            "Tests/ExampleTest.cs"
+          ]
+        }
+      ]
+    }
+  ],
+  "postActions": [
+    {
+      "id": "restore",
+      "actionId": "210D431B-A78B-4D2F-B762-4ED3E3EA9025"
+    }
+  ]
+}

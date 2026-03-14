@@ -1,0 +1,72 @@
+[
+    {
+        "Key": "Meta_InvalidInput",
+        "LocalizedValues": {
+            "en": "Invalid input provided.",
+            "pt": "Entrada inválida fornecida."
+        }
+    },
+    {
+        "Key": "Meta_InvalidId",
+        "LocalizedValues": {
+            "en": "Invalid ID provided.",
+            "pt": "ID inválido fornecido."
+        }
+    },
+    {
+        "Key": "Meta_InvalidValue",
+        "LocalizedValues": {
+            "en": "Invalid value provided.",
+            "pt": "Valor inválido fornecido."
+        }
+    },
+    {
+        "Key": "Meta_InvalidDatePast",
+        "LocalizedValues": {
+            "en": "Date cannot be in the past.",
+            "pt": "A data não pode estar no passado."
+        }
+    },
+    {
+        "Key": "Meta_InvalidUserId",
+        "LocalizedValues": {
+            "en": "Invalid user ID provided.",
+            "pt": "ID de usuário inválido fornecido."
+        }
+    },
+    {
+        "Key": "Meta_NotFound",
+        "LocalizedValues": {
+            "en": "The requested resource was not found.",
+            "pt": "O recurso solicitado não foi encontrado."
+        }
+    },
+    {
+        "Key": "Meta_Unauthorized",
+        "LocalizedValues": {
+            "en": "You are not authorized to perform this action.",
+            "pt": "Você não está autorizado a realizar esta ação."
+        }
+    },
+    {
+        "Key": "Meta_Forbidden",
+        "LocalizedValues": {
+            "en": "Access to this resource is forbidden.",
+            "pt": "O acesso a este recurso é proibido."
+        }
+    },
+    {
+        "Key": "Meta_RequiredField",
+        "LocalizedValues": {
+            "en": "This field is required.",
+            "pt": "Este campo é obrigatório."
+        }
+    },
+    {
+        "Key": "Meta_DuplicateEntry",
+        "LocalizedValues": {
+            "en": "A record with this value already exists.",
+            "pt": "Já existe um registro com este valor."
+        }
+    }
+]

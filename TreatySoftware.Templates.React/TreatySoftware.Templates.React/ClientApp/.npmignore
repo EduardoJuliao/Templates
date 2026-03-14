@@ -1,0 +1,7 @@
+__tests__/
+*.test.ts
+*.test.tsx
+coverage/
+node_modules/
+.vscode/
+dist/

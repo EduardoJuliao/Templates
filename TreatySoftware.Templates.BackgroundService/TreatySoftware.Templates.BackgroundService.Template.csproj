@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <PackageType>Template</PackageType>
+    <PackageId>TreatySoftware.Templates.BackgroundService</PackageId>
+    <VersionPrefix>1.6.0</VersionPrefix>
+    <Title>TreatySoftware Background Service Template</Title>
+    <Authors>TreatySoftware</Authors>
+    <Description>A .NET 8 Worker Service template with Hangfire job processing, Serilog structured
+      logging,
+      Hangfire.Console for job output, and cross-platform support for Windows Service and Linux
+      systemd.</Description>
+    <PackageTags>
+      dotnet-new;templates;worker;backgroundservice;hangfire;serilog;windows-service;systemd</PackageTags>
+    <PackageProjectUrl>https://dev.azure.com/TreatySoftware/_git/TreatySoftware.Templates</PackageProjectUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+
+    <TargetFramework>net8.0</TargetFramework>
+    <IncludeContentInPack>true</IncludeContentInPack>
+    <IncludeBuildOutput>false</IncludeBuildOutput>
+    <ContentTargetFolders>content</ContentTargetFolders>
+    <NoWarn>$(NoWarn);NU5128</NoWarn>
+    <NoDefaultExcludes>true</NoDefaultExcludes>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="TreatySoftware.Templates.BackgroundService\.template.config\**\*" />
+    <Content Include="TreatySoftware.Templates.BackgroundService\.install-scripts\**\*" />
+    <Content Include="TreatySoftware.Templates.BackgroundService\Extensions\**\*" />
+    <Content Include="TreatySoftware.Templates.BackgroundService\Filters\**\*" />
+    <Content Include="TreatySoftware.Templates.BackgroundService\Middlewares\**\*" />
+    <Content Include="TreatySoftware.Templates.BackgroundService\Pages\**\*" />
+    <Content Include="TreatySoftware.Templates.BackgroundService\Jobs\**\*" />
+    <Content Include="TreatySoftware.Templates.BackgroundService\Properties\**\*" />
+    <Content Include="TreatySoftware.Templates.BackgroundService\*.cs" />
+    <Content Include="TreatySoftware.Templates.BackgroundService\*.csproj" />
+    <Content Include="TreatySoftware.Templates.BackgroundService\*.json" />
+    <Content Include=".docs\**\*" />
+    <Content Remove="*.Template.csproj" />
+    <Compile Remove="**\*" />
+  </ItemGroup>
+
+</Project>

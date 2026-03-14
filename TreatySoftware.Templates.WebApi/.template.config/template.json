@@ -1,0 +1,87 @@
+{
+    "$schema": "http://json.schemastore.org/template",
+    "author": "TreatySoftware",
+    "classifications": [
+        "Web",
+        "WebAPI",
+        "Serilog",
+        "Swagger"
+    ],
+    "identity": "TreatySoftware.WebApi",
+    "name": "TreatySoftware Web API",
+    "shortName": "ts-webapi",
+    "description": "A .NET 8 Web API template with Serilog logging, Swagger, OpenTelemetry, response compression, and localization middleware.",
+    "tags": {
+        "language": "C#",
+        "type": "project"
+    },
+    "sourceName": "TreatySoftware.Templates.WebApi",
+    "preferNameDirectory": true,
+    "symbols": {
+        "logProjectName": {
+            "type": "generated",
+            "generator": "coalesce",
+            "parameters": {
+                "sourceVariableName": "name",
+                "fallbackVariableName": "name"
+            },
+            "replaces": "#Project_Name#"
+        },
+        "addExamples": {
+            "type": "parameter",
+            "datatype": "bool",
+            "defaultValue": "false",
+            "description": "Include example files (ExampleController, ExampleRequest, ExampleHostedService)"
+        }
+    },
+    "sources": [
+        {
+            "modifiers": [
+                {
+                    "exclude": [
+                        "obj/**",
+                        "bin/**",
+                        "*.user"
+                    ]
+                },
+                {
+                    "condition": "(!addExamples)",
+                    "exclude": [
+                        "Controllers/ExampleController.cs",
+                        "Requests/ExampleRequest.cs",
+                        "HostedServices/ExampleHostedService.cs"
+                    ]
+                }
+            ]
+        }
+    ],
+    "postActions": [
+        {
+            "id": "restore",
+            "description": "Restore NuGet packages",
+            "manualInstructions": [
+                {
+                    "text": "Run 'dotnet restore' to restore NuGet packages"
+                }
+            ],
+            "actionId": "210D431B-A78B-4D2F-B762-4ED3E3EA9025",
+            "continueOnError": true
+        },
+        {
+            "id": "instructions",
+            "description": "Manual actions required",
+            "manualInstructions": [
+                {
+                    "text": "To run the API: dotnet run"
+                },
+                {
+                    "text": "Swagger UI available at: http://localhost:5070/swagger"
+                },
+                {
+                    "text": "Update appsettings.json connection string before running"
+                }
+            ],
+            "actionId": "AC1156F7-BB77-4DB8-B28F-24EEBCCA1E5C"
+        }
+    ]
+}

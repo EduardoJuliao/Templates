@@ -1,0 +1,57 @@
+{
+    "$schema": "http://json.schemastore.org/template",
+    "author": "TreatySoftware",
+    "classifications": [
+        "DbRunner",
+        "Database",
+        "DbUp",
+        "Serilog"
+    ],
+    "identity": "TreatySoftware.DbRunner",
+    "name": "TreatySoftware DbRunner",
+    "shortName": "ts-dbrunner",
+    "description": "A .NET 8 database runner template using DbUp for SQL Server migrations with Serilog logging.",
+    "tags": {
+        "language": "C#",
+        "type": "project"
+    },
+    "sourceName": "TreatySoftware.Templates.DbRunner",
+    "preferNameDirectory": true,
+    "symbols": {
+        "logProjectName": {
+            "type": "generated",
+            "generator": "coalesce",
+            "parameters": {
+                "sourceVariableName": "name",
+                "fallbackVariableName": "name"
+            },
+            "replaces": "#Project_Name#"
+        }
+    },
+    "sources": [
+        {
+            "modifiers": [
+                {
+                    "exclude": [
+                        "obj/**",
+                        "bin/**",
+                        "*.user"
+                    ]
+                }
+            ]
+        }
+    ],
+    "postActions": [
+        {
+            "id": "restore",
+            "description": "Restore NuGet packages",
+            "manualInstructions": [
+                {
+                    "text": "Run 'dotnet restore' to restore NuGet packages"
+                }
+            ],
+            "actionId": "210D431B-A78B-4D2F-B762-4ED3E3EA9025",
+            "continueOnError": true
+        }
+    ]
+}

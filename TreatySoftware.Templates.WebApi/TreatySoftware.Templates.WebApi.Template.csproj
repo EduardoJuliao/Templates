@@ -1,0 +1,48 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <PackageType>Template</PackageType>
+    <PackageId>TreatySoftware.Templates.WebApi</PackageId>
+    <VersionPrefix>1.8.0</VersionPrefix>
+    <Title>TreatySoftware Web API Template</Title>
+    <Authors>TreatySoftware</Authors>
+    <Description>A .NET 8 Web API template with Serilog logging, Swagger, OpenTelemetry, response
+      compression, and localization middleware.</Description>
+    <PackageTags>dotnet-new;templates;webapi;serilog;swagger;opentelemetry;aspnetcore</PackageTags>
+    <PackageProjectUrl>https://dev.azure.com/TreatySoftware/_git/TreatySoftware.Templates</PackageProjectUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+
+    <TargetFramework>net8.0</TargetFramework>
+    <IncludeContentInPack>true</IncludeContentInPack>
+    <IncludeBuildOutput>false</IncludeBuildOutput>
+    <ContentTargetFolders>content</ContentTargetFolders>
+    <NoWarn>$(NoWarn);NU5128</NoWarn>
+    <NoDefaultExcludes>true</NoDefaultExcludes>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
+    <BaseIntermediateOutputPath>obj\template\</BaseIntermediateOutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include=".template.config\**\*" />
+    <Content Include="Controllers\**\*.cs" />
+    <Content Include="Extensions\**\*" />
+    <Content Include="HostedServices\**\*.cs" />
+    <Content Include="Middlewares\**\*.cs" />
+    <Content Include="Models\**\*.cs" />
+    <Content Include="Properties\**\*" />
+    <Content Include="Requests\**\*.cs" />
+    <Content Include="Services\**\*.cs" />
+    <Content Include="Swagger\**\*.cs" />
+    <Content Include="*.cs" />
+    <Content Include="*.csproj" Exclude="*.Template.csproj" />
+    <Content Include="*.json" />
+    <Content Include="*.config" />
+    <Content Include="*.http" />
+    <Content Include=".docs\**\*" />
+    <Content Include="Services\README.md" />
+    <Content Remove="*.Template.csproj" />
+    <Compile Remove="**\*" />
+  </ItemGroup>
+
+</Project>

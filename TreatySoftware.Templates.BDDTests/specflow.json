@@ -1,0 +1,14 @@
+{
+  "$schema": "https://specflow.org/specflow-json-schema.json",
+  "generator": {
+    "allowDebugGeneratedFiles": false
+  },
+  "runtime": {
+    "missingOrPendingStepsOutcome": "Pending"
+  },
+  "trace": {
+    "traceSuccessfulSteps": true,
+    "traceTimings": false,
+    "minTracedDuration": "0:0:0.1"
+  }
+}

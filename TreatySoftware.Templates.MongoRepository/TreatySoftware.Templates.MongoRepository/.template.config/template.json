@@ -1,0 +1,62 @@
+{
+    "$schema": "http://json.schemastore.org/template",
+    "author": "TreatySoftware",
+    "classifications": [
+        "Repository",
+        "MongoDB",
+        "NoSQL",
+        "Library"
+    ],
+    "identity": "TreatySoftware.MongoRepository",
+    "name": "TreatySoftware MongoDB Repository",
+    "shortName": "ts-mongo",
+    "description": "A .NET 8 MongoDB repository template. Implements MongoBaseRepository with full CRUD, paging, filtering, projection and aggregation support. API mirrors ts-efrepository for a consistent developer experience.",
+    "tags": {
+        "language": "C#",
+        "type": "project"
+    },
+    "sourceName": "TreatySoftware.Templates.MongoRepository",
+    "preferNameDirectory": true,
+    "symbols": {
+        "addExamples": {
+            "type": "parameter",
+            "datatype": "bool",
+            "defaultValue": "false",
+            "description": "Include example files (ExampleEntity, ExampleEntityMapping, ExampleMongoRepository)"
+        }
+    },
+    "sources": [
+        {
+            "modifiers": [
+                {
+                    "exclude": [
+                        "obj/**",
+                        "bin/**",
+                        "*.user"
+                    ]
+                },
+                {
+                    "condition": "(!addExamples)",
+                    "exclude": [
+                        "Entities/ExampleEntity.cs",
+                        "Mappings/ExampleEntityMapping.cs",
+                        "Repositories/ExampleMongoRepository.cs"
+                    ]
+                }
+            ]
+        }
+    ],
+    "postActions": [
+        {
+            "id": "restore",
+            "description": "Restore NuGet packages",
+            "manualInstructions": [
+                {
+                    "text": "Run 'dotnet restore' to restore NuGet packages"
+                }
+            ],
+            "actionId": "210D431B-A78B-4D2F-B762-4ED3E3EA9025",
+            "continueOnError": true
+        }
+    ]
+}

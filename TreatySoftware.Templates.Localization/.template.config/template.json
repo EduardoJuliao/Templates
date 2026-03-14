@@ -1,0 +1,45 @@
+{
+    "$schema": "http://json.schemastore.org/template",
+    "author": "TreatySoftware",
+    "classifications": [
+        "Library",
+        "Localization",
+        "i18n"
+    ],
+    "identity": "TreatySoftware.Localization",
+    "name": "TreatySoftware Localization Library",
+    "shortName": "ts-localization",
+    "description": "A .NET 8 class library template providing JSON-based localization with culture fallback support.",
+    "tags": {
+        "language": "C#",
+        "type": "project"
+    },
+    "sourceName": "TreatySoftware.Templates.Localization",
+    "preferNameDirectory": true,
+    "sources": [
+        {
+            "modifiers": [
+                {
+                    "exclude": [
+                        "obj/**",
+                        "bin/**",
+                        "*.user"
+                    ]
+                }
+            ]
+        }
+    ],
+    "postActions": [
+        {
+            "id": "restore",
+            "description": "Restore NuGet packages",
+            "manualInstructions": [
+                {
+                    "text": "Run 'dotnet restore' to restore NuGet packages"
+                }
+            ],
+            "actionId": "210D431B-A78B-4D2F-B762-4ED3E3EA9025",
+            "continueOnError": true
+        }
+    ]
+}

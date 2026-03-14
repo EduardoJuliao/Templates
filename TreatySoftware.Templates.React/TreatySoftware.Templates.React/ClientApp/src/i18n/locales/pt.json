@@ -1,0 +1,273 @@
+{
+    "nav": {
+        "brand": "TreatySoftware",
+        "home": "Início",
+        "components": "Componentes",
+        "notifications": "Notificações",
+        "markAllRead": "Marcar todas como lidas",
+        "user": "João Silva",
+        "login": "Entrar",
+        "logout": "Sair"
+    },
+    "home": {
+        "title": "Template React TreatySoftware",
+        "subtitle": "Um BFF ASP.NET Core pronto para produção com React 18, Vite, TypeScript e Fluent UI v9. O ASP.NET Core faz proxy do servidor de desenvolvimento Vite em desenvolvimento e serve o SPA compilado em produção.",
+        "exploreComponents": "Explorar Componentes",
+        "viewDocs": "Ver Documentação",
+        "badge": {
+            "react": "React 18",
+            "vite": "Vite 5",
+            "typescript": "TypeScript",
+            "fluentui": "Fluent UI v9",
+            "aspnet": "ASP.NET Core 8"
+        },
+        "features": {
+            "react": {
+                "title": "⚡ React 18 + Vite",
+                "subtitle": "HMR ultrarrápido",
+                "body": "Construído com o React mais recente com renderização concorrente e agrupamento automático. O Vite fornece inicialização instantânea do servidor de desenvolvimento e HMR sub-milissegundos."
+            },
+            "fluentui": {
+                "title": "🎨 Fluent UI v9",
+                "subtitle": "Sistema de design da Microsoft",
+                "body": "Mais de 80 componentes acessíveis com Griffel CSS-in-JS. Modo escuro, temas e suporte RTL integrados. Usado em todos os produtos Microsoft 365."
+            },
+            "bff": {
+                "title": "🔗 ASP.NET Core BFF",
+                "subtitle": "Padrão Backend for Frontend",
+                "body": "O ASP.NET Core atua como BFF: faz proxy do Vite em desenvolvimento via SpaProxy e serve o SPA compilado a partir de wwwroot em produção."
+            }
+        }
+    },
+    "components": {
+        "pageTitle": "Fluent UI v9 — Vitrine de Componentes",
+        "preview": "Prévia",
+        "code": "Código",
+        "appearances": "Aparências",
+        "sizes": "Tamanhos",
+        "variants": "Variantes",
+        "sections": {
+            "buttons": "Botões",
+            "formInputs": "Entradas de Formulário",
+            "badgesAvatars": "Emblemas & Avatares",
+            "cards": "Cartões",
+            "tags": "Etiquetas",
+            "accordion": "Acordeão",
+            "feedback": "Feedback & Status",
+            "tooltip": "Dica de Ferramenta",
+            "dialog": "Diálogo",
+            "toasts": "Notificações",
+            "dataGrid": "Grade de Dados",
+            "breadcrumb": "Breadcrumb",
+            "combobox": "Combobox",
+            "datePicker": "Date Picker",
+            "timePicker": "Time Picker",
+            "tree": "Tree",
+            "skeleton": "Skeleton",
+            "rating": "Rating",
+            "infoLabel": "Info Label",
+            "interactionTag": "Interaction Tags",
+            "linkText": "Link & Text",
+            "table": "Table",
+            "image": "Image",
+            "overflow": "Overflow",
+            "tsDataGrid": "TS DataGrid",
+            "tsConfirmDialog": "TS Confirm Dialog",
+            "tsDatePicker": "TS Date Picker",
+            "tsFileUpload": "TS File Upload",
+            "tsSearchInput": "TS Search Input",
+            "tsPageHeader": "TS Page Header"
+        },
+        "buttons": {
+            "primary": "Primário",
+            "secondary": "Secundário",
+            "outline": "Contorno",
+            "subtle": "Sutil",
+            "transparent": "Transparente",
+            "disabled": "Desabilitado",
+            "small": "Pequeno",
+            "medium": "Médio",
+            "large": "Grande",
+            "compound": "Botão Composto",
+            "compoundSub": "Com um subtítulo",
+            "toggle": "Alternar"
+        },
+        "toast": {
+            "triggerHint": "Acione notificações por intenção — fecham automaticamente após 4 s e pausam ao passar o mouse.",
+            "position": "Posição",
+            "undo": "Desfazer",
+            "dismiss": "Fechar",
+            "success": { "title": "Salvo com sucesso", "body": "Suas alterações foram persistidas." },
+            "error": { "title": "Algo deu errado", "body": "Tente novamente ou entre em contato com o suporte." },
+            "warning": { "title": "Proceda com cuidado", "body": "Esta ação pode ter efeitos colaterais." },
+            "info": { "title": "Para seu conhecimento", "body": "Aqui está alguma informação útil." }
+        },
+        "dialog": {
+            "open": "Abrir Diálogo",
+            "alert": "Diálogo de Alerta",
+            "title": "Confirmar Ação",
+            "content": "Este é um exemplo de diálogo Fluent UI v9. Você pode colocar qualquer conteúdo aqui — formulários, dados, confirmações ou outros componentes.",
+            "alertTitle": "⚠️ Excluir item?",
+            "alertContent": "Esta ação não pode ser desfeita. O item será permanentemente excluído.",
+            "cancel": "Cancelar",
+            "confirm": "Confirmar",
+            "delete": "Excluir"
+        },
+        "sidebar": {
+            "fluentui": "Fluent UI Components",
+            "tsComponents": "TS Components"
+        },
+        "fileUpload": {
+            "dragDrop": "Drag & drop files here, or click to browse",
+            "browse": "Browse",
+            "maxSize": "Max size: {{size}}MB",
+            "invalidSize": "File '{{name}}' exceeds the {{size}}MB limit",
+            "remove": "Remove"
+        },
+        "search": {
+            "placeholder": "Search...",
+            "clear": "Clear"
+        },
+        "confirm": {
+            "defaultTitle": "Confirm",
+            "defaultConfirm": "Confirm",
+            "defaultCancel": "Cancel"
+        },
+        "dataGrid": {
+            "filter": "Filtrar por nome…",
+            "name": "Nome",
+            "role": "Função",
+            "status": "Status",
+            "department": "Departamento",
+            "active": "ativo",
+            "inactive": "inativo",
+            "page": "Página {{current}} de {{total}}",
+            "perPage": "Por página",
+            "previous": "Anterior",
+            "next": "Próximo"
+        }
+    },
+    "login": {
+        "title": "Entrar",
+        "subtitle": "Faça login na sua conta para continuar",
+        "username": "Utilizador",
+        "password": "Palavra-passe",
+        "submit": "Entrar",
+        "error": "Utilizador ou palavra-passe inválidos",
+        "showPassword": "Mostrar palavra-passe",
+        "hidePassword": "Ocultar palavra-passe",
+        "forgotPassword": "Esqueceu a palavra-passe?",
+        "forgotTitle": "Recuperar Palavra-passe",
+        "forgotSubtitle": "Introduza o seu email e enviaremos um link de recuperação",
+        "email": "Email",
+        "sendResetLink": "Enviar Link de Recuperação",
+        "forgotError": "Erro ao enviar o link. Por favor tente novamente.",
+        "resetSubtitle": "Introduza a sua nova palavra-passe",
+        "debugTokenLabel": "Token de recuperação (demo — normalmente enviado por email)",
+        "debugTokenNote": "Em produção este token é enviado por email, não mostrado aqui.",
+        "newPassword": "Nova Palavra-passe",
+        "resetPassword": "Definir Nova Palavra-passe",
+        "resetError": "Erro ao redefinir a palavra-passe. O link pode ter expirado.",
+        "resetSuccessTitle": "Palavra-passe Atualizada",
+        "resetSuccess": "A sua palavra-passe foi atualizada. Pode iniciar sessão.",
+        "backToSignIn": "Voltar ao início de sessão"
+    },
+    "auth": {
+        "common": {
+            "showPassword": "Mostrar palavra-passe",
+            "hidePassword": "Ocultar palavra-passe",
+            "email": "Email",
+            "password": "Palavra-passe",
+            "loading": "A carregar..."
+        },
+        "login": {
+            "title": "Bem-vindo de Volta",
+            "subtitle": "Inicie sessão para continuar",
+            "username": "Utilizador",
+            "email": "Email",
+            "password": "Palavra-passe",
+            "rememberMe": "Lembrar-me",
+            "forgotPassword": "Esqueceu a palavra-passe?",
+            "submit": "Entrar",
+            "signingIn": "A entrar...",
+            "noAccount": "Não tem conta?",
+            "signUp": "Registar",
+            "error": "Credenciais inválidas. Por favor tente novamente."
+        },
+        "register": {
+            "title": "Criar Conta",
+            "subtitle": "Junte-se a nós hoje e comece",
+            "firstName": "Primeiro Nome",
+            "lastName": "Último Nome",
+            "email": "Email",
+            "password": "Palavra-passe",
+            "confirmPassword": "Confirmar Palavra-passe",
+            "acceptTerms": "Aceito os Termos e Condições",
+            "submit": "Criar Conta",
+            "creating": "A criar conta...",
+            "hasAccount": "Já tem uma conta?",
+            "signIn": "Entrar",
+            "passwordStrength": "Força da palavra-passe:",
+            "weak": "Fraca",
+            "fair": "Razoável",
+            "good": "Boa",
+            "strong": "Forte",
+            "checkEmail": "Verifique o Seu Email",
+            "verificationSent": "Enviámos um link de verificação para",
+            "checkInbox": "Por favor verifique a sua caixa de entrada e clique no link para verificar a sua conta.",
+            "goToLogin": "Ir para Login",
+            "error": "Registo falhou. Por favor tente novamente."
+        },
+        "forgotPassword": {
+            "title": "Esqueceu a Palavra-passe",
+            "subtitle": "Introduza o seu email e enviaremos um link de recuperação",
+            "email": "Email",
+            "submit": "Enviar Link de Recuperação",
+            "sending": "A enviar...",
+            "success": "Verifique o seu email para o link de recuperação",
+            "backToLogin": "Voltar ao login",
+            "error": "Erro ao enviar o link. Por favor tente novamente."
+        },
+        "resetPassword": {
+            "title": "Redefinir Palavra-passe",
+            "subtitle": "Introduza a sua nova palavra-passe",
+            "newPassword": "Nova Palavra-passe",
+            "confirmPassword": "Confirmar Palavra-passe",
+            "submit": "Definir Nova Palavra-passe",
+            "resetting": "A redefinir...",
+            "success": "Palavra-passe atualizada com sucesso!",
+            "goToLogin": "Ir para Login",
+            "error": "Erro ao redefinir a palavra-passe. O link pode ter expirado."
+        },
+        "verifyEmail": {
+            "title": "Verificar o Seu Email",
+            "verifying": "A verificar...",
+            "success": "Email verificado com sucesso!",
+            "error": "Verificação falhou. O link pode ter expirado.",
+            "goToLogin": "Ir para Login",
+            "resend": "Reenviar email de verificação"
+        },
+        "twoFactor": {
+            "title": "Autenticação de Dois Fatores",
+            "subtitle": "Introduza o código da sua aplicação de autenticação",
+            "code": "Código de Verificação",
+            "submit": "Verificar",
+            "verifying": "A verificar...",
+            "error": "Código inválido. Por favor tente novamente.",
+            "backToLogin": "Voltar ao login",
+            "setup": {
+                "title": "Configurar Autenticação de Dois Fatores",
+                "subtitle": "Leia este código QR com a sua aplicação de autenticação",
+                "step1": "Instale uma aplicação de autenticação (Google Authenticator, Authy, etc.)",
+                "step2": "Leia o código QR abaixo",
+                "step3": "Introduza o código de 6 dígitos para confirmar",
+                "manualEntry": "Ou introduza este código manualmente:",
+                "code": "Código de Verificação",
+                "submit": "Ativar 2FA",
+                "enabling": "A ativar...",
+                "success": "Autenticação de dois fatores ativada!",
+                "error": "Erro ao ativar 2FA. Por favor tente novamente."
+            }
+        }
+    }
+}

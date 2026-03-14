@@ -1,0 +1,117 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TreatySoftware.Templates.DbRunner", "TreatySoftware.Templates.DbRunner\TreatySoftware.Templates.DbRunner.csproj", "{9C88B78C-1250-467D-A25D-1169BCC0BC22}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TreatySoftware.Templates.Localization", "TreatySoftware.Templates.Localization\TreatySoftware.Templates.Localization.csproj", "{77FB50A7-5D83-41CA-8DF2-8B296FA19BA6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TreatySoftware.Templates.WebApi", "TreatySoftware.Templates.WebApi\TreatySoftware.Templates.WebApi.csproj", "{86108CDB-5A96-46A7-9C2F-EC5830C207AA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TreatySoftware.Templates.BackgroundService", "TreatySoftware.Templates.BackgroundService\TreatySoftware.Templates.BackgroundService\TreatySoftware.Templates.BackgroundService.csproj", "{C5D28970-5C6E-487A-5F88-CA97CBA89921}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TreatySoftware.Templates.WebSiteScripts", "TreatySoftware.Templates.WebSiteScripts\TreatySoftware.Templates.WebSiteScripts.csproj", "{5DE02282-F4D1-597B-80D1-480D27AF0D2A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Commons", "Commons", "{C881294D-E583-47B2-A870-5BE70A90A027}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Web", "Web", "{98A86AD9-EE28-4B38-A670-5EAD940989F0}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{55579794-44B7-4F6B-B98F-CA419FCE3B90}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TreatySoftware.Templates.RepositoryIntegrationTests", "TreatySoftware.Templates.RepositoryIntegrationTests\TreatySoftware.Templates.RepositoryIntegrationTests.csproj", "{3E8631BA-0001-4E9B-879F-DA3043BCFFE2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TreatySoftware.Templates.Domain", "TreatySoftware.Templates.Domain\TreatySoftware.Templates.Domain.csproj", "{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TreatySoftware.Templates.EntityFrameworkRepository", "TreatySoftware.Templates.EntityFrameworkRepository\TreatySoftware.Templates.EntityFrameworkRepository.csproj", "{C2D3E4F5-A6B7-8901-CDEF-234567890ABC}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ReactApp", "ReactApp", "{E5F6A7B8-C9D0-1234-5678-ABCDEF012345}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TreatySoftware.Templates.React", "TreatySoftware.Templates.React\TreatySoftware.Templates.React\TreatySoftware.Templates.React.csproj", "{F6A7B8C9-D0E1-2345-6789-BCDEF0123456}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TreatySoftware.Templates.MongoRepository", "TreatySoftware.Templates.MongoRepository\TreatySoftware.Templates.MongoRepository\TreatySoftware.Templates.MongoRepository.csproj", "{F3A4B5C6-D7E8-9012-F3A4-B5C6D7E89012}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Repositories", "Repositories", "{25172130-76CA-46BF-A222-0C0E728ABAD6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TreatySoftware.Templates.E2ETests", "TreatySoftware.Templates.E2ETests\TreatySoftware.Templates.E2ETests.csproj", "{A2B3C4D5-E6F7-8901-AB23-456789ABCDEF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TreatySoftware.Templates.BDDTests", "TreatySoftware.Templates.BDDTests\TreatySoftware.Templates.BDDTests.csproj", "{B3C4D5E6-F7A8-9012-BC34-567890BCDEF0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9C88B78C-1250-467D-A25D-1169BCC0BC22}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9C88B78C-1250-467D-A25D-1169BCC0BC22}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9C88B78C-1250-467D-A25D-1169BCC0BC22}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9C88B78C-1250-467D-A25D-1169BCC0BC22}.Release|Any CPU.Build.0 = Release|Any CPU
+		{77FB50A7-5D83-41CA-8DF2-8B296FA19BA6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{77FB50A7-5D83-41CA-8DF2-8B296FA19BA6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{77FB50A7-5D83-41CA-8DF2-8B296FA19BA6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{77FB50A7-5D83-41CA-8DF2-8B296FA19BA6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{86108CDB-5A96-46A7-9C2F-EC5830C207AA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{86108CDB-5A96-46A7-9C2F-EC5830C207AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{86108CDB-5A96-46A7-9C2F-EC5830C207AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{86108CDB-5A96-46A7-9C2F-EC5830C207AA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C5D28970-5C6E-487A-5F88-CA97CBA89921}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C5D28970-5C6E-487A-5F88-CA97CBA89921}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C5D28970-5C6E-487A-5F88-CA97CBA89921}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C5D28970-5C6E-487A-5F88-CA97CBA89921}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5DE02282-F4D1-597B-80D1-480D27AF0D2A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5DE02282-F4D1-597B-80D1-480D27AF0D2A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5DE02282-F4D1-597B-80D1-480D27AF0D2A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5DE02282-F4D1-597B-80D1-480D27AF0D2A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3E8631BA-0001-4E9B-879F-DA3043BCFFE2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3E8631BA-0001-4E9B-879F-DA3043BCFFE2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3E8631BA-0001-4E9B-879F-DA3043BCFFE2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3E8631BA-0001-4E9B-879F-DA3043BCFFE2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C2D3E4F5-A6B7-8901-CDEF-234567890ABC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C2D3E4F5-A6B7-8901-CDEF-234567890ABC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C2D3E4F5-A6B7-8901-CDEF-234567890ABC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C2D3E4F5-A6B7-8901-CDEF-234567890ABC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F6A7B8C9-D0E1-2345-6789-BCDEF0123456}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F6A7B8C9-D0E1-2345-6789-BCDEF0123456}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F6A7B8C9-D0E1-2345-6789-BCDEF0123456}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F6A7B8C9-D0E1-2345-6789-BCDEF0123456}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F3A4B5C6-D7E8-9012-F3A4-B5C6D7E89012}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F3A4B5C6-D7E8-9012-F3A4-B5C6D7E89012}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F3A4B5C6-D7E8-9012-F3A4-B5C6D7E89012}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F3A4B5C6-D7E8-9012-F3A4-B5C6D7E89012}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A2B3C4D5-E6F7-8901-AB23-456789ABCDEF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A2B3C4D5-E6F7-8901-AB23-456789ABCDEF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A2B3C4D5-E6F7-8901-AB23-456789ABCDEF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A2B3C4D5-E6F7-8901-AB23-456789ABCDEF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B3C4D5E6-F7A8-9012-BC34-567890BCDEF0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B3C4D5E6-F7A8-9012-BC34-567890BCDEF0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B3C4D5E6-F7A8-9012-BC34-567890BCDEF0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B3C4D5E6-F7A8-9012-BC34-567890BCDEF0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{9C88B78C-1250-467D-A25D-1169BCC0BC22} = {55579794-44B7-4F6B-B98F-CA419FCE3B90}
+		{77FB50A7-5D83-41CA-8DF2-8B296FA19BA6} = {C881294D-E583-47B2-A870-5BE70A90A027}
+		{86108CDB-5A96-46A7-9C2F-EC5830C207AA} = {98A86AD9-EE28-4B38-A670-5EAD940989F0}
+		{C5D28970-5C6E-487A-5F88-CA97CBA89921} = {55579794-44B7-4F6B-B98F-CA419FCE3B90}
+		{5DE02282-F4D1-597B-80D1-480D27AF0D2A} = {98A86AD9-EE28-4B38-A670-5EAD940989F0}
+		{3E8631BA-0001-4E9B-879F-DA3043BCFFE2} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{A1B2C3D4-E5F6-7890-ABCD-EF1234567890} = {C881294D-E583-47B2-A870-5BE70A90A027}
+		{C2D3E4F5-A6B7-8901-CDEF-234567890ABC} = {25172130-76CA-46BF-A222-0C0E728ABAD6}
+		{E5F6A7B8-C9D0-1234-5678-ABCDEF012345} = {98A86AD9-EE28-4B38-A670-5EAD940989F0}
+		{F6A7B8C9-D0E1-2345-6789-BCDEF0123456} = {E5F6A7B8-C9D0-1234-5678-ABCDEF012345}
+		{F3A4B5C6-D7E8-9012-F3A4-B5C6D7E89012} = {25172130-76CA-46BF-A222-0C0E728ABAD6}
+		{A2B3C4D5-E6F7-8901-AB23-456789ABCDEF} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{B3C4D5E6-F7A8-9012-BC34-567890BCDEF0} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DAFE96C1-8E94-48B2-B35A-10A24CF65378}
+	EndGlobalSection
+EndGlobal

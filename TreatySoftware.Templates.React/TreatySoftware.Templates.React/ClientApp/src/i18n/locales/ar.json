@@ -1,0 +1,273 @@
+{
+    "nav": {
+        "brand": "TreatySoftware",
+        "home": "الرئيسية",
+        "components": "المكونات",
+        "notifications": "الإشعارات",
+        "markAllRead": "تحديد الكل كمقروء",
+        "user": "جون دو",
+        "login": "تسجيل الدخول",
+        "logout": "تسجيل الخروج"
+    },
+    "home": {
+        "title": "قالب TreatySoftware React",
+        "subtitle": "قالب جاهز للإنتاج يجمع بين ASP.NET Core BFF وReact 18 وVite وTypeScript وFluent UI v9. يعمل ASP.NET Core كخادم وكيل لـ Vite في التطوير ويخدم التطبيق المبني في الإنتاج.",
+        "exploreComponents": "استكشف المكونات",
+        "viewDocs": "عرض التوثيق",
+        "badge": {
+            "react": "React 18",
+            "vite": "Vite 5",
+            "typescript": "TypeScript",
+            "fluentui": "Fluent UI v9",
+            "aspnet": "ASP.NET Core 8"
+        },
+        "features": {
+            "react": {
+                "title": "⚡ React 18 + Vite",
+                "subtitle": "سرعة فائقة مع HMR",
+                "body": "مبني بأحدث إصدار من React مع العرض المتزامن والتجميع التلقائي. يوفر Vite بدء تشغيل فوري للخادم وتحديثات فورية."
+            },
+            "fluentui": {
+                "title": "🎨 Fluent UI v9",
+                "subtitle": "نظام تصميم مايكروسوفت",
+                "body": "أكثر من 80 مكوناً قابلاً للوصول مع Griffel CSS-in-JS. دعم مدمج للوضع الداكن والسمات واللغات من اليمين لليسار."
+            },
+            "bff": {
+                "title": "🔗 ASP.NET Core BFF",
+                "subtitle": "نمط الواجهة الخلفية للواجهة الأمامية",
+                "body": "يعمل ASP.NET Core كـ BFF: يوكّل Vite في التطوير عبر SpaProxy ويخدم التطبيق المبني من wwwroot في الإنتاج."
+            }
+        }
+    },
+    "components": {
+        "pageTitle": "Fluent UI v9 — عرض المكونات",
+        "preview": "معاينة",
+        "code": "الكود",
+        "appearances": "المظاهر",
+        "sizes": "الأحجام",
+        "variants": "المتغيرات",
+        "sections": {
+            "buttons": "الأزرار",
+            "formInputs": "حقول الإدخال",
+            "badgesAvatars": "الشارات والصور الرمزية",
+            "cards": "البطاقات",
+            "tags": "العلامات",
+            "accordion": "الأكورديون",
+            "feedback": "التغذية الراجعة والحالة",
+            "tooltip": "تلميح الأداة",
+            "dialog": "مربع الحوار",
+            "toasts": "الإشعارات المنبثقة",
+            "dataGrid": "شبكة البيانات",
+            "breadcrumb": "Breadcrumb",
+            "combobox": "Combobox",
+            "datePicker": "Date Picker",
+            "timePicker": "Time Picker",
+            "tree": "Tree",
+            "skeleton": "Skeleton",
+            "rating": "Rating",
+            "infoLabel": "Info Label",
+            "interactionTag": "Interaction Tags",
+            "linkText": "Link & Text",
+            "table": "Table",
+            "image": "Image",
+            "overflow": "Overflow",
+            "tsDataGrid": "TS DataGrid",
+            "tsConfirmDialog": "TS Confirm Dialog",
+            "tsDatePicker": "TS Date Picker",
+            "tsFileUpload": "TS File Upload",
+            "tsSearchInput": "TS Search Input",
+            "tsPageHeader": "TS Page Header"
+        },
+        "buttons": {
+            "primary": "أساسي",
+            "secondary": "ثانوي",
+            "outline": "مخطط",
+            "subtle": "خفيف",
+            "transparent": "شفاف",
+            "disabled": "معطل",
+            "small": "صغير",
+            "medium": "متوسط",
+            "large": "كبير",
+            "compound": "زر مركب",
+            "compoundSub": "مع عنوان فرعي",
+            "toggle": "زر تبديل"
+        },
+        "toast": {
+            "triggerHint": "قم بتشغيل الإشعارات حسب النوع — تُغلق تلقائياً بعد 4 ثوانٍ وتتوقف عند التمرير.",
+            "position": "الموضع",
+            "undo": "تراجع",
+            "dismiss": "إغلاق",
+            "success": { "title": "تم الحفظ بنجاح", "body": "تم حفظ تغييراتك." },
+            "error": { "title": "حدث خطأ ما", "body": "يرجى المحاولة مرة أخرى أو التواصل مع الدعم." },
+            "warning": { "title": "تابع بحذر", "body": "قد يكون لهذا الإجراء آثار جانبية." },
+            "info": { "title": "للمعلومة", "body": "إليك بعض المعلومات المفيدة." }
+        },
+        "dialog": {
+            "open": "فتح مربع الحوار",
+            "alert": "مربع حوار تنبيه",
+            "title": "تأكيد الإجراء",
+            "content": "هذا مثال على مربع حوار Fluent UI v9. يمكنك وضع أي محتوى هنا — نماذج أو بيانات أو تأكيدات أو مكونات أخرى.",
+            "alertTitle": "⚠️ حذف العنصر؟",
+            "alertContent": "لا يمكن التراجع عن هذا الإجراء. سيتم حذف العنصر بشكل نهائي.",
+            "cancel": "إلغاء",
+            "confirm": "تأكيد",
+            "delete": "حذف"
+        },
+        "sidebar": {
+            "fluentui": "Fluent UI Components",
+            "tsComponents": "TS Components"
+        },
+        "fileUpload": {
+            "dragDrop": "Drag & drop files here, or click to browse",
+            "browse": "Browse",
+            "maxSize": "Max size: {{size}}MB",
+            "invalidSize": "File '{{name}}' exceeds the {{size}}MB limit",
+            "remove": "Remove"
+        },
+        "search": {
+            "placeholder": "Search...",
+            "clear": "Clear"
+        },
+        "confirm": {
+            "defaultTitle": "Confirm",
+            "defaultConfirm": "Confirm",
+            "defaultCancel": "Cancel"
+        },
+        "dataGrid": {
+            "filter": "تصفية حسب الاسم...",
+            "name": "الاسم",
+            "role": "الدور",
+            "status": "الحالة",
+            "department": "القسم",
+            "active": "نشط",
+            "inactive": "غير نشط",
+            "page": "الصفحة {{current}} من {{total}}",
+            "perPage": "لكل صفحة",
+            "previous": "السابق",
+            "next": "التالي"
+        }
+    },
+    "login": {
+        "title": "تسجيل الدخول",
+        "subtitle": "سجّل دخولك إلى حسابك للمتابعة",
+        "username": "اسم المستخدم",
+        "password": "كلمة المرور",
+        "submit": "تسجيل الدخول",
+        "error": "اسم المستخدم أو كلمة المرور غير صحيحة",
+        "showPassword": "إظهار كلمة المرور",
+        "hidePassword": "إخفاء كلمة المرور",
+        "forgotPassword": "نسيت كلمة المرور؟",
+        "forgotTitle": "استعادة كلمة المرور",
+        "forgotSubtitle": "أدخل بريدك الإلكتروني وسنرسل لك رابط الاستعادة",
+        "email": "البريد الإلكتروني",
+        "sendResetLink": "إرسال رابط الاستعادة",
+        "forgotError": "فشل في إرسال الرابط. يرجى المحاولة مرة أخرى.",
+        "resetSubtitle": "أدخل كلمة المرور الجديدة",
+        "debugTokenLabel": "رمز الاستعادة (تجريبي — يُرسل عادةً عبر البريد الإلكتروني)",
+        "debugTokenNote": "في الإنتاج، يُرسل هذا الرمز عبر البريد الإلكتروني ولا يُعرض هنا.",
+        "newPassword": "كلمة المرور الجديدة",
+        "resetPassword": "تعيين كلمة المرور الجديدة",
+        "resetError": "فشل في إعادة تعيين كلمة المرور. قد يكون الرابط قد انتهت صلاحيته.",
+        "resetSuccessTitle": "تم تحديث كلمة المرور",
+        "resetSuccess": "تم تحديث كلمة مرورك بنجاح. يمكنك الآن تسجيل الدخول.",
+        "backToSignIn": "العودة إلى تسجيل الدخول"
+    },
+    "auth": {
+        "common": {
+            "showPassword": "إظهار كلمة المرور",
+            "hidePassword": "إخفاء كلمة المرور",
+            "email": "البريد الإلكتروني",
+            "password": "كلمة المرور",
+            "loading": "جارٍ التحميل..."
+        },
+        "login": {
+            "title": "مرحباً بعودتك",
+            "subtitle": "سجّل دخولك للمتابعة",
+            "username": "اسم المستخدم",
+            "email": "البريد الإلكتروني",
+            "password": "كلمة المرور",
+            "rememberMe": "تذكرني",
+            "forgotPassword": "نسيت كلمة المرور؟",
+            "submit": "تسجيل الدخول",
+            "signingIn": "جارٍ تسجيل الدخول...",
+            "noAccount": "ليس لديك حساب؟",
+            "signUp": "إنشاء حساب",
+            "error": "بيانات اعتماد غير صحيحة. يرجى المحاولة مرة أخرى."
+        },
+        "register": {
+            "title": "إنشاء حساب",
+            "subtitle": "انضم إلينا اليوم وابدأ",
+            "firstName": "الاسم الأول",
+            "lastName": "اسم العائلة",
+            "email": "البريد الإلكتروني",
+            "password": "كلمة المرور",
+            "confirmPassword": "تأكيد كلمة المرور",
+            "acceptTerms": "أوافق على الشروط والأحكام",
+            "submit": "إنشاء حساب",
+            "creating": "جارٍ إنشاء الحساب...",
+            "hasAccount": "لديك حساب بالفعل؟",
+            "signIn": "تسجيل الدخول",
+            "passwordStrength": "قوة كلمة المرور:",
+            "weak": "ضعيفة",
+            "fair": "مقبولة",
+            "good": "جيدة",
+            "strong": "قوية",
+            "checkEmail": "تحقق من بريدك الإلكتروني",
+            "verificationSent": "لقد أرسلنا رابط التحقق إلى",
+            "checkInbox": "يرجى التحقق من صندوق الوارد والنقر على الرابط للتحقق من حسابك.",
+            "goToLogin": "الذهاب إلى تسجيل الدخول",
+            "error": "فشل التسجيل. يرجى المحاولة مرة أخرى."
+        },
+        "forgotPassword": {
+            "title": "نسيت كلمة المرور",
+            "subtitle": "أدخل بريدك الإلكتروني وسنرسل لك رابط الاستعادة",
+            "email": "البريد الإلكتروني",
+            "submit": "إرسال رابط الاستعادة",
+            "sending": "جارٍ الإرسال...",
+            "success": "تحقق من بريدك الإلكتروني للحصول على رابط الاستعادة",
+            "backToLogin": "العودة إلى تسجيل الدخول",
+            "error": "فشل في إرسال الرابط. يرجى المحاولة مرة أخرى."
+        },
+        "resetPassword": {
+            "title": "إعادة تعيين كلمة المرور",
+            "subtitle": "أدخل كلمة المرور الجديدة",
+            "newPassword": "كلمة المرور الجديدة",
+            "confirmPassword": "تأكيد كلمة المرور",
+            "submit": "تعيين كلمة المرور الجديدة",
+            "resetting": "جارٍ إعادة التعيين...",
+            "success": "تم تحديث كلمة المرور بنجاح!",
+            "goToLogin": "الذهاب إلى تسجيل الدخول",
+            "error": "فشل في إعادة تعيين كلمة المرور. قد يكون الرابط قد انتهت صلاحيته."
+        },
+        "verifyEmail": {
+            "title": "تحقق من بريدك الإلكتروني",
+            "verifying": "جارٍ التحقق...",
+            "success": "تم التحقق من البريد الإلكتروني بنجاح!",
+            "error": "فشل التحقق. قد يكون الرابط قد انتهت صلاحيته.",
+            "goToLogin": "الذهاب إلى تسجيل الدخول",
+            "resend": "إعادة إرسال بريد التحقق"
+        },
+        "twoFactor": {
+            "title": "المصادقة الثنائية",
+            "subtitle": "أدخل الرمز من تطبيق المصادقة الخاص بك",
+            "code": "رمز التحقق",
+            "submit": "تحقق",
+            "verifying": "جارٍ التحقق...",
+            "error": "رمز غير صحيح. يرجى المحاولة مرة أخرى.",
+            "backToLogin": "العودة إلى تسجيل الدخول",
+            "setup": {
+                "title": "إعداد المصادقة الثنائية",
+                "subtitle": "امسح رمز QR هذا باستخدام تطبيق المصادقة الخاص بك",
+                "step1": "قم بتثبيت تطبيق مصادقة (Google Authenticator، Authy، إلخ)",
+                "step2": "امسح رمز QR أدناه",
+                "step3": "أدخل الرمز المكون من 6 أرقام للتأكيد",
+                "manualEntry": "أو أدخل هذا الرمز يدوياً:",
+                "code": "رمز التحقق",
+                "submit": "تفعيل 2FA",
+                "enabling": "جارٍ التفعيل...",
+                "success": "تم تفعيل المصادقة الثنائية!",
+                "error": "فشل في تفعيل 2FA. يرجى المحاولة مرة أخرى."
+            }
+        }
+    }
+}

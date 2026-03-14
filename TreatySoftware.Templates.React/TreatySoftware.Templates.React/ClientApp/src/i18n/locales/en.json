@@ -1,0 +1,273 @@
+{
+    "nav": {
+        "brand": "TreatySoftware",
+        "home": "Home",
+        "components": "Components",
+        "notifications": "Notifications",
+        "markAllRead": "Mark all as read",
+        "user": "John Doe",
+        "login": "Sign In",
+        "logout": "Sign Out"
+    },
+    "home": {
+        "title": "TreatySoftware React Template",
+        "subtitle": "A production-ready ASP.NET Core BFF with React 18, Vite, TypeScript, and Fluent UI v9. ASP.NET Core proxies the Vite dev server in development and serves the built SPA in production.",
+        "exploreComponents": "Explore Components",
+        "viewDocs": "View Documentation",
+        "badge": {
+            "react": "React 18",
+            "vite": "Vite 5",
+            "typescript": "TypeScript",
+            "fluentui": "Fluent UI v9",
+            "aspnet": "ASP.NET Core 8"
+        },
+        "features": {
+            "react": {
+                "title": "⚡ React 18 + Vite",
+                "subtitle": "Lightning-fast HMR",
+                "body": "Built with the latest React featuring concurrent rendering and automatic batching. Vite provides instant dev server startup and sub-millisecond HMR."
+            },
+            "fluentui": {
+                "title": "🎨 Fluent UI v9",
+                "subtitle": "Microsoft's design system",
+                "body": "80+ accessible components with Griffel CSS-in-JS. Dark mode, theming, and RTL support built in. Used across Microsoft 365 products."
+            },
+            "bff": {
+                "title": "🔗 ASP.NET Core BFF",
+                "subtitle": "Backend for Frontend pattern",
+                "body": "ASP.NET Core acts as a BFF: proxies Vite in development via SpaProxy and serves the built SPA from wwwroot in production."
+            }
+        }
+    },
+    "components": {
+        "pageTitle": "Fluent UI v9 — Component Showcase",
+        "preview": "Preview",
+        "code": "Code",
+        "appearances": "Appearances",
+        "sizes": "Sizes",
+        "variants": "Variants",
+        "sections": {
+            "buttons": "Buttons",
+            "formInputs": "Form Inputs",
+            "badgesAvatars": "Badges & Avatars",
+            "cards": "Cards",
+            "tags": "Tags",
+            "accordion": "Accordion",
+            "feedback": "Feedback & Status",
+            "tooltip": "Tooltip",
+            "dialog": "Dialog",
+            "toasts": "Toasts",
+            "dataGrid": "DataGrid",
+            "breadcrumb": "Breadcrumb",
+            "combobox": "Combobox",
+            "datePicker": "Date Picker",
+            "timePicker": "Time Picker",
+            "tree": "Tree",
+            "skeleton": "Skeleton",
+            "rating": "Rating",
+            "infoLabel": "Info Label",
+            "interactionTag": "Interaction Tags",
+            "linkText": "Link & Text",
+            "table": "Table",
+            "image": "Image",
+            "overflow": "Overflow",
+            "tsDataGrid": "TS DataGrid",
+            "tsConfirmDialog": "TS Confirm Dialog",
+            "tsDatePicker": "TS Date Picker",
+            "tsFileUpload": "TS File Upload",
+            "tsSearchInput": "TS Search Input",
+            "tsPageHeader": "TS Page Header"
+        },
+        "buttons": {
+            "primary": "Primary",
+            "secondary": "Secondary",
+            "outline": "Outline",
+            "subtle": "Subtle",
+            "transparent": "Transparent",
+            "disabled": "Disabled",
+            "small": "Small",
+            "medium": "Medium",
+            "large": "Large",
+            "compound": "Compound Button",
+            "compoundSub": "With a subtitle",
+            "toggle": "Toggle"
+        },
+        "toast": {
+            "triggerHint": "Trigger toasts by intent — they auto-dismiss after 4 s and pause on hover.",
+            "position": "Position",
+            "undo": "Undo",
+            "dismiss": "Dismiss",
+            "success": { "title": "Saved successfully", "body": "Your changes have been persisted." },
+            "error": { "title": "Something went wrong", "body": "Please try again or contact support." },
+            "warning": { "title": "Proceed with caution", "body": "This action may have side effects." },
+            "info": { "title": "Just so you know", "body": "Here is some useful information." }
+        },
+        "dialog": {
+            "open": "Open Dialog",
+            "alert": "Alert Dialog",
+            "title": "Confirm Action",
+            "content": "This is an example Fluent UI v9 dialog. You can put any content here — forms, data, confirmations, or other components.",
+            "alertTitle": "⚠️ Delete item?",
+            "alertContent": "This action cannot be undone. The item will be permanently deleted.",
+            "cancel": "Cancel",
+            "confirm": "Confirm",
+            "delete": "Delete"
+        },
+        "sidebar": {
+            "fluentui": "Fluent UI Components",
+            "tsComponents": "TS Components"
+        },
+        "fileUpload": {
+            "dragDrop": "Drag & drop files here, or click to browse",
+            "browse": "Browse",
+            "maxSize": "Max size: {{size}}MB",
+            "invalidSize": "File '{{name}}' exceeds the {{size}}MB limit",
+            "remove": "Remove"
+        },
+        "search": {
+            "placeholder": "Search...",
+            "clear": "Clear"
+        },
+        "confirm": {
+            "defaultTitle": "Confirm",
+            "defaultConfirm": "Confirm",
+            "defaultCancel": "Cancel"
+        },
+        "dataGrid": {
+            "filter": "Filter by name…",
+            "name": "Name",
+            "role": "Role",
+            "status": "Status",
+            "department": "Department",
+            "active": "active",
+            "inactive": "inactive",
+            "page": "Page {{current}} of {{total}}",
+            "perPage": "Per page",
+            "previous": "Previous",
+            "next": "Next"
+        }
+    },
+    "login": {
+        "title": "Sign In",
+        "subtitle": "Sign in to your account to continue",
+        "username": "Username",
+        "password": "Password",
+        "submit": "Sign In",
+        "error": "Invalid username or password",
+        "showPassword": "Show password",
+        "hidePassword": "Hide password",
+        "forgotPassword": "Forgot password?",
+        "forgotTitle": "Forgot Password",
+        "forgotSubtitle": "Enter your email and we'll send you a reset link",
+        "email": "Email",
+        "sendResetLink": "Send Reset Link",
+        "forgotError": "Failed to send reset link. Please try again.",
+        "resetSubtitle": "Enter your new password below",
+        "debugTokenLabel": "Reset token (demo — normally sent by email)",
+        "debugTokenNote": "In production this token is emailed, not shown here.",
+        "newPassword": "New Password",
+        "resetPassword": "Set New Password",
+        "resetError": "Failed to reset password. The link may have expired.",
+        "resetSuccessTitle": "Password Updated",
+        "resetSuccess": "Your password has been updated. You can now sign in.",
+        "backToSignIn": "Back to sign in"
+    },
+    "auth": {
+        "common": {
+            "showPassword": "Show password",
+            "hidePassword": "Hide password",
+            "email": "Email",
+            "password": "Password",
+            "loading": "Loading..."
+        },
+        "login": {
+            "title": "Welcome Back",
+            "subtitle": "Sign in to your account to continue",
+            "username": "Username",
+            "email": "Email",
+            "password": "Password",
+            "rememberMe": "Remember me",
+            "forgotPassword": "Forgot password?",
+            "submit": "Sign In",
+            "signingIn": "Signing in...",
+            "noAccount": "Don't have an account?",
+            "signUp": "Sign up",
+            "error": "Invalid credentials. Please try again."
+        },
+        "register": {
+            "title": "Create Account",
+            "subtitle": "Join us today and get started",
+            "firstName": "First Name",
+            "lastName": "Last Name",
+            "email": "Email",
+            "password": "Password",
+            "confirmPassword": "Confirm Password",
+            "acceptTerms": "I agree to the Terms and Conditions",
+            "submit": "Create Account",
+            "creating": "Creating account...",
+            "hasAccount": "Already have an account?",
+            "signIn": "Sign in",
+            "passwordStrength": "Password strength:",
+            "weak": "Weak",
+            "fair": "Fair",
+            "good": "Good",
+            "strong": "Strong",
+            "checkEmail": "Check Your Email",
+            "verificationSent": "We've sent a verification link to",
+            "checkInbox": "Please check your inbox and click the link to verify your account.",
+            "goToLogin": "Go to Login",
+            "error": "Registration failed. Please try again."
+        },
+        "forgotPassword": {
+            "title": "Forgot Password",
+            "subtitle": "Enter your email and we'll send you a reset link",
+            "email": "Email",
+            "submit": "Send Reset Link",
+            "sending": "Sending...",
+            "success": "Check your email for a reset link",
+            "backToLogin": "Back to login",
+            "error": "Failed to send reset link. Please try again."
+        },
+        "resetPassword": {
+            "title": "Reset Password",
+            "subtitle": "Enter your new password below",
+            "newPassword": "New Password",
+            "confirmPassword": "Confirm Password",
+            "submit": "Set New Password",
+            "resetting": "Resetting...",
+            "success": "Password updated successfully!",
+            "goToLogin": "Go to Login",
+            "error": "Failed to reset password. The link may have expired."
+        },
+        "verifyEmail": {
+            "title": "Verify Your Email",
+            "verifying": "Verifying...",
+            "success": "Email verified successfully!",
+            "error": "Verification failed. The link may have expired.",
+            "goToLogin": "Go to Login",
+            "resend": "Resend verification email"
+        },
+        "twoFactor": {
+            "title": "Two-Factor Authentication",
+            "subtitle": "Enter the code from your authenticator app",
+            "code": "Verification Code",
+            "submit": "Verify",
+            "verifying": "Verifying...",
+            "error": "Invalid code. Please try again.",
+            "backToLogin": "Back to login",
+            "setup": {
+                "title": "Setup Two-Factor Authentication",
+                "subtitle": "Scan this QR code with your authenticator app",
+                "step1": "Install an authenticator app (Google Authenticator, Authy, etc.)",
+                "step2": "Scan the QR code below",
+                "step3": "Enter the 6-digit code to confirm",
+                "manualEntry": "Or enter this code manually:",
+                "code": "Verification Code",
+                "submit": "Enable 2FA",
+                "enabling": "Enabling...",
+                "success": "Two-factor authentication enabled!",
+                "error": "Failed to enable 2FA. Please try again."
+            }
+        }
+    }
+}

@@ -1,0 +1,83 @@
+# Pipeline - DbRunner Template
+# main branch  → isRelease=true  → stable pack + push to NuGet feed
+# PR to main   → isRelease=false → pre-release pack + push to NuGet feed
+
+trigger:
+  branches:
+    include:
+      - main
+  paths:
+    include:
+      - TreatySoftware.Templates.DbRunner/**
+
+pr:
+  branches:
+    include:
+      - main
+  paths:
+    include:
+      - TreatySoftware.Templates.DbRunner/**
+
+pool:
+  vmImage: "windows-latest"
+
+variables:
+  buildConfiguration: "Release"
+  templatePath: "TreatySoftware.Templates.DbRunner"
+  projectFile: "$(templatePath)/TreatySoftware.Templates.DbRunner.Template.csproj"
+  isRelease: $[eq(variables['Build.SourceBranch'], 'refs/heads/main')]
+
+steps:
+  - task: DotNetCoreCLI@2
+    displayName: "dotnet restore"
+    inputs:
+      command: restore
+      projects: "$(projectFile)"
+      verbosityRestore: "Minimal"
+
+  - task: DotNetCoreCLI@2
+    displayName: "dotnet build"
+    inputs:
+      command: build
+      projects: "$(projectFile)"
+      arguments: "--configuration $(buildConfiguration) --no-restore"
+
+  # Pre-release pack (PR)
+  - task: DotNetCoreCLI@2
+    displayName: "dotnet pack (pre-release)"
+    condition: ne(variables['isRelease'], true)
+    inputs:
+      command: pack
+      packagesToPack: "$(projectFile)"
+      configuration: "$(buildConfiguration)"
+      outputDir: "$(Build.ArtifactStagingDirectory)"
+      nobuild: true
+      versioningScheme: "off"
+      buildProperties: "VersionSuffix=pre-$(Build.BuildId)"
+
+  # Stable pack (main)
+  - task: DotNetCoreCLI@2
+    displayName: "dotnet pack (stable)"
+    condition: eq(variables['isRelease'], true)
+    inputs:
+      command: pack
+      packagesToPack: "$(projectFile)"
+      configuration: "$(buildConfiguration)"
+      outputDir: "$(Build.ArtifactStagingDirectory)"
+      nobuild: true
+      versioningScheme: "off"
+
+  - task: PublishBuildArtifacts@1
+    displayName: "Publish build artifacts"
+    inputs:
+      pathToPublish: "$(Build.ArtifactStagingDirectory)"
+      artifactName: "nuget-packages"
+
+  - task: DotNetCoreCLI@2
+    displayName: "dotnet push"
+    condition: succeeded()
+    inputs:
+      command: push
+      packagesToPush: "$(Build.ArtifactStagingDirectory)/**/*.nupkg"
+      nuGetFeedType: "internal"
+      publishVstsFeed: "001e9150-ac05-4d11-9e3c-2b7009c42b70"

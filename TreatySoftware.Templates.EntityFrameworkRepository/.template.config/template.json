@@ -1,0 +1,62 @@
+{
+    "$schema": "http://json.schemastore.org/template",
+    "author": "TreatySoftware",
+    "classifications": [
+        "Repository",
+        "EntityFramework",
+        "EFCore",
+        "Library"
+    ],
+    "identity": "TreatySoftware.EntityFrameworkRepository",
+    "name": "TreatySoftware Entity Framework Repository",
+    "shortName": "ts-efrepository",
+    "description": "A .NET 8 Entity Framework Core repository template. Implements BaseRepository with full read, write, aggregation and projection support. Designed to pair with ts-domain but not coupled to it.",
+    "tags": {
+        "language": "C#",
+        "type": "project"
+    },
+    "sourceName": "TreatySoftware.Templates.EntityFrameworkRepository",
+    "preferNameDirectory": true,
+    "symbols": {
+        "addExamples": {
+            "type": "parameter",
+            "datatype": "bool",
+            "defaultValue": "false",
+            "description": "Include example files (ExampleEntity, ExampleEntityMapping, ExampleRepository)"
+        }
+    },
+    "sources": [
+        {
+            "modifiers": [
+                {
+                    "exclude": [
+                        "obj/**",
+                        "bin/**",
+                        "*.user"
+                    ]
+                },
+                {
+                    "condition": "(!addExamples)",
+                    "exclude": [
+                        "Entities/ExampleEntity.cs",
+                        "Mappings/ExampleEntityMapping.cs",
+                        "Repositories/ExampleRepository.cs"
+                    ]
+                }
+            ]
+        }
+    ],
+    "postActions": [
+        {
+            "id": "restore",
+            "description": "Restore NuGet packages",
+            "manualInstructions": [
+                {
+                    "text": "Run 'dotnet restore' to restore NuGet packages"
+                }
+            ],
+            "actionId": "210D431B-A78B-4D2F-B762-4ED3E3EA9025",
+            "continueOnError": true
+        }
+    ]
+}

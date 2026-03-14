@@ -1,0 +1,106 @@
+{
+    "$schema": "http://json.schemastore.org/template",
+    "author": "TreatySoftware",
+    "classifications": [
+        "React",
+        "Frontend",
+        "Fluent UI",
+        "BFF",
+        "TypeScript"
+    ],
+    "identity": "TreatySoftware.React",
+    "name": "TreatySoftware React BFF with Fluent UI",
+    "shortName": "ts-react",
+    "description": "An ASP.NET Core 8 BFF template with React 18, Vite, TypeScript, and Fluent UI v9. Proxies the Vite dev server in development and serves the built SPA in production.",
+    "tags": {
+        "language": "C#",
+        "type": "project"
+    },
+    "sourceName": "TreatySoftware.Templates.React",
+    "preferNameDirectory": true,
+    "symbols": {
+        "projectName": {
+            "type": "parameter",
+            "datatype": "string",
+            "description": "The name of the project (e.g., 'MyCompany.MyProject.React')",
+            "defaultValue": "TreatySoftware.Templates.React",
+            "replaces": "TreatySoftware.Templates.React",
+            "fileRename": "TreatySoftware.Templates.React"
+        },
+        "includeExamplePage": {
+            "type": "parameter",
+            "datatype": "bool",
+            "description": "Include the Fluent UI component showcase page with TS utility components (TsDataGrid, TsDatePicker, etc.)",
+            "defaultValue": "false"
+        },
+        "includeAuth": {
+            "type": "parameter",
+            "datatype": "bool",
+            "description": "Include ASP.NET Core Cookie Authentication with login, logout, and current-user endpoints",
+            "defaultValue": "false"
+        }
+    },
+    "sources": [
+        {
+            "modifiers": [
+                {
+                    "exclude": [
+                        "obj/**",
+                        "bin/**",
+                        "*.user",
+                        "ClientApp/node_modules/**",
+                        "ClientApp/dist/**"
+                    ]
+                },
+                {
+                    "condition": "(!includeExamplePage)",
+                    "exclude": [
+                        "ClientApp/src/components/Components/**",
+                        "ClientApp/src/components/Common/TsDataGrid.tsx",
+                        "ClientApp/src/components/Common/TsConfirmDialog.tsx",
+                        "ClientApp/src/components/Common/TsDatePicker.tsx",
+                        "ClientApp/src/components/Common/TsFileUpload.tsx",
+                        "ClientApp/src/components/Common/TsSearchInput.tsx",
+                        "ClientApp/src/components/Common/TsPageHeader.tsx"
+                    ]
+                },
+                {
+                    "condition": "(!includeAuth)",
+                    "exclude": [
+                        "ClientApp/src/api/authApiClient.ts",
+                        "ClientApp/src/components/Auth/LoginPage.tsx"
+                    ]
+                }
+            ]
+        }
+    ],
+    "postActions": [
+        {
+            "id": "restore",
+            "description": "Restore NuGet packages",
+            "manualInstructions": [
+                {
+                    "text": "Run 'dotnet restore' to restore NuGet packages"
+                }
+            ],
+            "actionId": "210D431B-A78B-4D2F-B762-4ED3E3EA9025",
+            "continueOnError": true
+        },
+        {
+            "id": "instructions",
+            "description": "Manual actions required",
+            "manualInstructions": [
+                {
+                    "text": "Run 'npm install' inside the ClientApp/ directory to install frontend dependencies"
+                },
+                {
+                    "text": "To run: 'dotnet run' (automatically starts the Vite dev server via SpaProxy)"
+                },
+                {
+                    "text": "To build for production: 'dotnet publish' (runs 'npm run build' and copies dist/ to wwwroot/')"
+                }
+            ],
+            "actionId": "AC1156F7-BB77-4DB8-B28F-24EEBCCA1E5C"
+        }
+    ]
+}

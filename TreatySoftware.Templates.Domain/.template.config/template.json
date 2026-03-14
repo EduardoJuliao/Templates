@@ -1,0 +1,83 @@
+{
+    "$schema": "http://json.schemastore.org/template",
+    "author": "TreatySoftware",
+    "classifications": [
+        "Domain",
+        "DDD",
+        "Library",
+        "Services"
+    ],
+    "identity": "TreatySoftware.Domain",
+    "name": "TreatySoftware Domain Library",
+    "shortName": "ts-domain",
+    "description": "A .NET 8 domain/business logic layer template with DDD patterns: repository interfaces, domain services, entities, DTOs, and domain exceptions. Optionally includes BCrypt password hashing and user authentication.",
+    "tags": {
+        "language": "C#",
+        "type": "project"
+    },
+    "sourceName": "TreatySoftware.Templates.Domain",
+    "preferNameDirectory": true,
+    "symbols": {
+        "addAuth": {
+            "type": "parameter",
+            "datatype": "bool",
+            "defaultValue": "false",
+            "description": "Include BCrypt password hashing and user authentication services (IPasswordHasher, PasswordHasherService, UserEntity, IUserService, UserService)"
+        },
+        "addExamples": {
+            "type": "parameter",
+            "datatype": "bool",
+            "defaultValue": "false",
+            "description": "Include example files (ExampleEntity, ExampleService, ExampleStatus, example DTOs and interfaces)"
+        }
+    },
+    "sources": [
+        {
+            "modifiers": [
+                {
+                    "exclude": [
+                        "obj/**",
+                        "bin/**",
+                        "*.user"
+                    ]
+                },
+                {
+                    "condition": "(!addAuth)",
+                    "exclude": [
+                        "Interfaces/Auth/IPasswordHasher.cs",
+                        "Services/PasswordHasherService.cs",
+                        "Services/UserService.cs",
+                        "Entities/UserEntity.cs",
+                        "Dtos/Inputs/Auth/**",
+                        "Dtos/Results/Auth/**",
+                        "Interfaces/Services/IUserService.cs"
+                    ]
+                },
+                {
+                    "condition": "(!addExamples)",
+                    "exclude": [
+                        "Common/Enums/ExampleStatus.cs",
+                        "Dtos/Inputs/Example/**",
+                        "Dtos/Results/Example/**",
+                        "Entities/ExampleEntity.cs",
+                        "Interfaces/Services/IExampleService.cs",
+                        "Services/ExampleService.cs"
+                    ]
+                }
+            ]
+        }
+    ],
+    "postActions": [
+        {
+            "id": "restore",
+            "description": "Restore NuGet packages",
+            "manualInstructions": [
+                {
+                    "text": "Run 'dotnet restore' to restore NuGet packages"
+                }
+            ],
+            "actionId": "210D431B-A78B-4D2F-B762-4ED3E3EA9025",
+            "continueOnError": true
+        }
+    ]
+}

@@ -1,0 +1,657 @@
+# ---------------------------------------------------------------------------
+# WebApi Variables
+# ---------------------------------------------------------------------------
+
+variable "WebApi.ConnectionString" {
+    value "Data Source=#{DB_SERVER};Initial Catalog=#{DB_NAME};User ID=#{DB_USER};Password=#{DB_PASSWORD};Persist Security Info=False;Encrypt=True;TrustServerCertificate=True" 
+    { }
+}
+
+variable "WebApi.Serilog.OverrideMinimumLevel" {
+    value "Information" {
+        environment = ["production"]
+    }
+
+    value "Debug" {
+        environment = ["uat"]
+    }
+
+    value "Verbose" {
+        environment = ["development", "qa"]
+    }
+}
+
+variable "WebApi.Serilog.Console.Enabled" {
+    value "true" {}
+}
+
+variable "WebApi.Serilog.Seq.Enabled" {
+    value "true" {}
+}
+
+variable "WebApi.Serilog.Seq.URL" {
+    value "" {
+        environment = ["development"]
+    }
+
+    value "" {
+        environment = ["qa"]
+    }
+
+    value "" {
+        environment = ["uat"]
+    }
+
+    value "" {
+        environment = ["production"]
+    }
+}
+
+variable "WebApi.Serilog.Seq.ApiKey" {
+    value "" {
+        environment = ["development"]
+    }
+
+    value "" {
+        environment = ["qa"]
+    }
+
+    value "" {
+        environment = ["uat"]
+    }
+
+    value "" {
+        environment = ["production"]
+    }
+}
+
+variable "WebApi.Serilog.PhysicalLog.Enabled" {
+    value "true" {}
+}
+
+variable "WebApi.Serilog.PhysicalLog.Path" {
+    value "" {
+        environment = ["development"]
+    }
+
+    value "" {
+        environment = ["qa"]
+    }
+
+    value "" {
+        environment = ["uat"]
+    }
+
+    value "" {
+        environment = ["production"]
+    }
+}
+
+variable "WebApi.Serilog.PhysicalLog.FileSizeLimitBytes" {
+    value "10485760" {}
+}
+
+variable "WebApi.Serilog.PhysicalLog.RollOnFileSizeLimit" {
+    value "true" {}
+}
+
+variable "WebApi.Serilog.PhysicalLog.RetainedFileCountLimit" {
+    value "5" {}
+}
+
+variable "WebApi.Serilog.PhysicalLog.RollingInterval" {
+    value "Day" {}
+}
+
+variable "WebApi.Serilog.TeamsWebHook.Enabled" {
+    value "true" {
+        environment = ["uat", "production"]
+    }
+
+    value "false" {
+        environment = ["development", "qa"]
+    }
+}
+
+variable "WebApi.Serilog.TeamsWebHook.Url" {
+    value "" {
+        environment = ["development"]
+    }
+
+    value "" {
+        environment = ["qa"]
+    }
+
+    value "" {
+        environment = ["uat"]
+    }
+
+    value "" {
+        environment = ["production"]
+    }
+}
+
+variable "WebApi.Jwt.Secret" {
+    value "" {
+        environment = ["development"]
+    }
+
+    value "" {
+        environment = ["qa"]
+    }
+
+    value "" {
+        environment = ["uat"]
+    }
+
+    value "" {
+        environment = ["production"]
+    }
+}
+
+variable "WebApi.Jwt.Issuer" {
+    value "" {
+        environment = ["development"]
+    }
+
+    value "" {
+        environment = ["qa"]
+    }
+
+    value "" {
+        environment = ["uat"]
+    }
+
+    value "" {
+        environment = ["production"]
+    }
+}
+
+variable "WebApi.Jwt.Audience" {
+    value "" {
+        environment = ["development"]
+    }
+
+    value "" {
+        environment = ["qa"]
+    }
+
+    value "" {
+        environment = ["uat"]
+    }
+
+    value "" {
+        environment = ["production"]
+    }
+}
+
+variable "WebApi.Jwt.AccessTokenExpiryMinutes" {
+    value "30" {
+        environment = ["uat", "production"]
+    }
+
+    value "60" {
+        environment = ["development", "qa"]
+    }
+}
+
+variable "WebApi.Jwt.RefreshTokenExpiryDays" {
+    value "7" {}
+}
+
+variable "WebApi.Serilog.Datadog.Enabled" {
+    value "true" {
+        environment = ["uat", "production"]
+    }
+
+    value "false" {
+        environment = ["development", "qa"]
+    }
+}
+
+variable "WebApi.Serilog.Datadog.ApiKey" {
+    value "" {
+        environment = ["development"]
+    }
+
+    value "" {
+        environment = ["qa"]
+    }
+
+    value "" {
+        environment = ["uat"]
+    }
+
+    value "" {
+        environment = ["production"]
+    }
+}
+
+variable "WebApi.Serilog.Datadog.Host" {
+    value "" {
+        environment = ["development"]
+    }
+
+    value "" {
+        environment = ["qa"]
+    }
+
+    value "" {
+        environment = ["uat"]
+    }
+
+    value "" {
+        environment = ["production"]
+    }
+}
+
+variable "WebApi.Serilog.Datadog.MinimumLevel" {
+    value "Warning" {
+        environment = ["production"]
+    }
+
+    value "Information" {
+        environment = ["development", "qa", "uat"]
+    }
+}
+
+# ---------------------------------------------------------------------------
+# DbRunner Variables
+# ---------------------------------------------------------------------------
+
+variable "DbRunner.ConnectionString" {
+    value "Data Source=#{DB_SERVER};Initial Catalog=#{DB_NAME};User ID=#{DB_USER};Password=#{DB_PASSWORD};Persist Security Info=False;Encrypt=True;TrustServerCertificate=True" 
+    { }
+}
+
+variable "DbRunner.Serilog.OverrideMinimumLevel" {
+    value "Information" {
+        environment = ["production"]
+    }
+
+    value "Debug" {
+        environment = ["uat"]
+    }
+
+    value "Verbose" {
+        environment = ["development", "qa"]
+    }
+}
+
+variable "DbRunner.Serilog.Console.Enabled" {
+    value "true" {}
+}
+
+variable "DbRunner.Serilog.Seq.Enabled" {
+    value "true" {}
+}
+
+variable "DbRunner.Serilog.Seq.URL" {
+    value "" {
+        environment = ["development"]
+    }
+
+    value "" {
+        environment = ["qa"]
+    }
+
+    value "" {
+        environment = ["uat"]
+    }
+
+    value "" {
+        environment = ["production"]
+    }
+}
+
+variable "DbRunner.Serilog.Seq.ApiKey" {
+    value "" {
+        environment = ["development"]
+    }
+
+    value "" {
+        environment = ["qa"]
+    }
+
+    value "" {
+        environment = ["uat"]
+    }
+
+    value "" {
+        environment = ["production"]
+    }
+}
+
+variable "DbRunner.Serilog.PhysicalLog.Enabled" {
+    value "true" {}
+}
+
+variable "DbRunner.Serilog.PhysicalLog.Path" {
+    value "" {
+        environment = ["development"]
+    }
+
+    value "" {
+        environment = ["qa"]
+    }
+
+    value "" {
+        environment = ["uat"]
+    }
+
+    value "" {
+        environment = ["production"]
+    }
+}
+
+variable "DbRunner.Serilog.PhysicalLog.FileSizeLimitBytes" {
+    value "10485760" {}
+}
+
+variable "DbRunner.Serilog.PhysicalLog.RollOnFileSizeLimit" {
+    value "true" {}
+}
+
+variable "DbRunner.Serilog.PhysicalLog.RetainedFileCountLimit" {
+    value "5" {}
+}
+
+variable "DbRunner.Serilog.PhysicalLog.RollingInterval" {
+    value "Day" {}
+}
+
+variable "DbRunner.Serilog.Datadog.Enabled" {
+    value "true" {
+        environment = ["uat", "production"]
+    }
+
+    value "false" {
+        environment = ["development", "qa"]
+    }
+}
+
+variable "DbRunner.Serilog.Datadog.ApiKey" {
+    value "" {
+        environment = ["development"]
+    }
+
+    value "" {
+        environment = ["qa"]
+    }
+
+    value "" {
+        environment = ["uat"]
+    }
+
+    value "" {
+        environment = ["production"]
+    }
+}
+
+variable "DbRunner.Serilog.Datadog.Host" {
+    value "" {
+        environment = ["development"]
+    }
+
+    value "" {
+        environment = ["qa"]
+    }
+
+    value "" {
+        environment = ["uat"]
+    }
+
+    value "" {
+        environment = ["production"]
+    }
+}
+
+variable "DbRunner.Serilog.Datadog.MinimumLevel" {
+    value "Warning" {
+        environment = ["production"]
+    }
+
+    value "Information" {
+        environment = ["development", "qa", "uat"]
+    }
+}
+
+# ---------------------------------------------------------------------------
+# BackgroundService Variables
+# ---------------------------------------------------------------------------
+
+variable "BackgroundService.Urls" {
+    value "http://localhost:5000" {}
+}
+
+variable "BackgroundService.Serilog.OverrideMinimumLevel" {
+    value "Information" {
+        environment = ["production"]
+    }
+
+    value "Debug" {
+        environment = ["uat"]
+    }
+
+    value "Verbose" {
+        environment = ["development", "qa"]
+    }
+}
+
+variable "BackgroundService.Serilog.Console.Enabled" {
+    value "true" {}
+}
+
+variable "BackgroundService.Serilog.Seq.Enabled" {
+    value "true" {}
+}
+
+variable "BackgroundService.Serilog.Seq.URL" {
+    value "" {
+        environment = ["development"]
+    }
+
+    value "" {
+        environment = ["qa"]
+    }
+
+    value "" {
+        environment = ["uat"]
+    }
+
+    value "" {
+        environment = ["production"]
+    }
+}
+
+variable "BackgroundService.Serilog.Seq.ApiKey" {
+    value "" {
+        environment = ["development"]
+    }
+
+    value "" {
+        environment = ["qa"]
+    }
+
+    value "" {
+        environment = ["uat"]
+    }
+
+    value "" {
+        environment = ["production"]
+    }
+}
+
+variable "BackgroundService.Serilog.PhysicalLog.Enabled" {
+    value "true" {}
+}
+
+variable "BackgroundService.Serilog.PhysicalLog.Path" {
+    value "" {
+        environment = ["development"]
+    }
+
+    value "" {
+        environment = ["qa"]
+    }
+
+    value "" {
+        environment = ["uat"]
+    }
+
+    value "" {
+        environment = ["production"]
+    }
+}
+
+variable "BackgroundService.Serilog.PhysicalLog.FileSizeLimitBytes" {
+    value "10485760" {}
+}
+
+variable "BackgroundService.Serilog.PhysicalLog.RollOnFileSizeLimit" {
+    value "true" {}
+}
+
+variable "BackgroundService.Serilog.PhysicalLog.RetainedFileCountLimit" {
+    value "5" {}
+}
+
+variable "BackgroundService.Serilog.PhysicalLog.RollingInterval" {
+    value "Day" {}
+}
+
+variable "BackgroundService.Serilog.TeamsWebHook.Enabled" {
+    value "true" {
+        environment = ["uat", "production"]
+    }
+
+    value "false" {
+        environment = ["development", "qa"]
+    }
+}
+
+variable "BackgroundService.Serilog.TeamsWebHook.Url" {
+    value "" {
+        environment = ["development"]
+    }
+
+    value "" {
+        environment = ["qa"]
+    }
+
+    value "" {
+        environment = ["uat"]
+    }
+
+    value "" {
+        environment = ["production"]
+    }
+}
+
+variable "BackgroundService.Hangfire.WorkerCount" {
+    value "4" {
+        environment = ["uat", "production"]
+    }
+
+    value "2" {
+        environment = ["development", "qa"]
+    }
+}
+
+variable "BackgroundService.Hangfire.ServerName" {
+    value "" {}
+}
+
+variable "BackgroundService.Hangfire.Dashboard.Title" {
+    value "Background Jobs Dashboard - Production" {
+        environment = ["production"]
+    }
+
+    value "Background Jobs Dashboard - UAT" {
+        environment = ["uat"]
+    }
+
+    value "Background Jobs Dashboard - QA" {
+        environment = ["qa"]
+    }
+
+    value "Background Jobs Dashboard - Development" {
+        environment = ["development"]
+    }
+}
+
+variable "BackgroundService.Hangfire.Dashboard.AllowLocalOnly" {
+    value "false" {
+        environment = ["uat", "production"]
+    }
+
+    value "true" {
+        environment = ["development", "qa"]
+    }
+}
+
+variable "BackgroundService.Hangfire.Dashboard.RequiredRole" {
+    value "Administrator" {
+        environment = ["uat", "production"]
+    }
+
+    value "" {
+        environment = ["development", "qa"]
+    }
+}
+
+variable "BackgroundService.Serilog.Datadog.Enabled" {
+    value "true" {
+        environment = ["uat", "production"]
+    }
+
+    value "false" {
+        environment = ["development", "qa"]
+    }
+}
+
+variable "BackgroundService.Serilog.Datadog.ApiKey" {
+    value "" {
+        environment = ["development"]
+    }
+
+    value "" {
+        environment = ["qa"]
+    }
+
+    value "" {
+        environment = ["uat"]
+    }
+
+    value "" {
+        environment = ["production"]
+    }
+}
+
+variable "BackgroundService.Serilog.Datadog.Host" {
+    value "" {
+        environment = ["development"]
+    }
+
+    value "" {
+        environment = ["qa"]
+    }
+
+    value "" {
+        environment = ["uat"]
+    }
+
+    value "" {
+        environment = ["production"]
+    }
+}
+
+variable "BackgroundService.Serilog.Datadog.MinimumLevel" {
+    value "Warning" {
+        environment = ["production"]
+    }
+
+    value "Information" {
+        environment = ["development", "qa", "uat"]
+    }
+}

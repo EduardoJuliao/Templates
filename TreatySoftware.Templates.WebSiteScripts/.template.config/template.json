@@ -1,0 +1,67 @@
+{
+    "$schema": "http://json.schemastore.org/template",
+    "author": "TreatySoftware",
+    "classifications": [
+        "TypeScript",
+        "JavaScript",
+        "WebSite",
+        "Scripts"
+    ],
+    "identity": "TreatySoftware.WebSiteScripts",
+    "name": "TreatySoftware WebSite Scripts",
+    "shortName": "ts-websitescripts",
+    "description": "A TypeScript project template for legacy website scripts with Jest testing, esbuild bundling, and namespace-based IIFE output.",
+    "tags": {
+        "language": "TypeScript",
+        "type": "project"
+    },
+    "sourceName": "TreatySoftware.ProjectName.WebSite.Scripts",
+    "preferNameDirectory": true,
+    "symbols": {
+        "projectName": {
+            "type": "parameter",
+            "datatype": "string",
+            "description": "The name of the project (e.g., 'MyCompany.MyProject')",
+            "defaultValue": "TreatySoftware.ProjectName",
+            "replaces": "TreatySoftware.ProjectName",
+            "fileRename": "TreatySoftware.ProjectName"
+        },
+        "npmPackageName": {
+            "type": "parameter",
+            "datatype": "string",
+            "description": "The npm package name (lowercase with hyphens)",
+            "defaultValue": "treatysoftware-projectname-javascript",
+            "replaces": "treatysoftware-projectname-javascript"
+        }
+    },
+    "sources": [
+        {
+            "modifiers": [
+                {
+                    "exclude": [
+                        "node_modules/**",
+                        "dist/**",
+                        "obj/**",
+                        "bin/**",
+                        "*.user",
+                        "coverage/**",
+                        "junit.xml",
+                        "package-lock.json"
+                    ]
+                }
+            ]
+        }
+    ],
+    "postActions": [
+        {
+            "id": "instructions",
+            "description": "Manual actions required",
+            "manualInstructions": [
+                {
+                    "text": "Run 'npm install' to restore packages"
+                }
+            ],
+            "actionId": "AC1156F7-BB77-4DB8-B28F-24EEBCCA1E5C"
+        }
+    ]
+}

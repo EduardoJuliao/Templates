@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.VisualStudio.JavaScript.Sdk/1.0.2752196">
+  <PropertyGroup>
+    <!-- Only run build:dev locally, not on Azure (TF_BUILD is set by Azure Pipelines) -->
+    <BuildCommand Condition="'$(TF_BUILD)' != 'true'">npm run build:dev</BuildCommand>
+    <BuildCommand Condition="'$(TF_BUILD)' == 'true'">
+    </BuildCommand>
+  </PropertyGroup>
+  <ItemGroup>
+    <Folder Include="src\" />
+  </ItemGroup>
+</Project>

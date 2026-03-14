@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <PackageType>Template</PackageType>
+    <PackageId>TreatySoftware.Templates.React</PackageId>
+    <VersionPrefix>1.6.0</VersionPrefix>
+    <Title>TreatySoftware React BFF Template</Title>
+    <Authors>TreatySoftware</Authors>
+    <Description>An ASP.NET Core 8 BFF (Backend for Frontend) template with React 18, Vite,
+      TypeScript, and Fluent UI v9. Targets IIS/server deployment with a built-in Vite dev-server
+      proxy for local development. v1.6 adds advanced i18n with language persistence, LanguageSelector component,
+      and comprehensive auth translations (en, pt, es, ar).</Description>
+    <PackageTags>dotnet-new;templates;react;vite;typescript;fluentui;bff;aspnetcore;i18n</PackageTags>
+    <PackageProjectUrl>https://dev.azure.com/TreatySoftware/_git/TreatySoftware.Templates</PackageProjectUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+
+    <TargetFramework>net8.0</TargetFramework>
+    <IncludeContentInPack>true</IncludeContentInPack>
+    <IncludeBuildOutput>false</IncludeBuildOutput>
+    <ContentTargetFolders>content</ContentTargetFolders>
+    <NoWarn>$(NoWarn);NU5128</NoWarn>
+    <NoDefaultExcludes>true</NoDefaultExcludes>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="TreatySoftware.Templates.React\.template.config\**\*" />
+    <Content Include="TreatySoftware.Templates.React\Properties\**\*" />
+    <Content Include="TreatySoftware.Templates.React\ClientApp\**\*"
+      Exclude="TreatySoftware.Templates.React\ClientApp\node_modules\**;
+                      TreatySoftware.Templates.React\ClientApp\dist\**" />
+    <Content Include="TreatySoftware.Templates.React\*.cs" />
+    <Content Include="TreatySoftware.Templates.React\*.csproj" />
+    <Content Include="TreatySoftware.Templates.React\*.json" />
+    <Content Include=".docs\**\*" />
+    <Content Remove="*.Template.csproj" />
+    <Compile Remove="**\*" />
+  </ItemGroup>
+
+</Project>

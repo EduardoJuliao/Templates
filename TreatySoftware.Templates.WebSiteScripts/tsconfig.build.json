@@ -1,0 +1,27 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "none",
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "resolveJsonModule": false,
+    "target": "ES5",
+    "lib": [
+      "ES5",
+      "DOM"
+    ],
+    "types": [
+      "jquery",
+      "node"
+    ]
+  },
+  "include": [
+    "src/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "__tests__",
+    "**/*.test.ts"
+  ]
+}
